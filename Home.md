@@ -2,8 +2,8 @@
 ## # Docker commands
 
 
-* Here are all of the commands we covered for Docker with a few others added, which you might use if you build containers frequently:
-* For more in-depth information about parameters required for each, or to see commands that we have not covered yet, type docker help in the Terminal or the command by itself into the Terminal. You can also visit https://docs.docker.com/ and explore the documentation if the information provided by the CLI output is not good enough, and it may contain more recent data.
+Here are all of the commands we covered for Docker with a few others added, which you might use if you build containers frequently:
+For more in-depth information about parameters required for each, or to see commands that we have not covered yet, type docker help in the Terminal or the command by itself into the Terminal. You can also visit https://docs.docker.com/ and explore the documentation if the information provided by the CLI output is not good enough, and it may contain more recent data.
 * docker attach - Attach the shell's input/output/error stream to the container
 * docker build - Build a Docker image based on a provided Dockerfile
 * docker cp - Copy files between container and host
@@ -27,4 +27,4 @@
 * docker top - Show running processes of a container
 * docker unpause - Resume all processes in a paused container
 * docker version - Show the Docker version
-# Recently, Docker commands have begun to be isolated into their own docker CLI sections like docker container, to separate them from other cluster management commands. To use this newer syntax, just prepend any command with the container (that is, docker stop turns into docker container stop). You can feel free to use either version, though keep an eye out as you can probably expect the older style to be deprecated at some point even though the new style is overly verbose for most Docker usage.
+Recently, Docker commands have begun to be isolated into their own docker CLI sections like docker container, to separate them from other cluster management commands. To use this newer syntax, just prepend any command with the container (that is, docker stop turns into docker container stop). You can feel free to use either version, though keep an eye out as you can probably expect the older style to be deprecated at some point even though the new style is overly verbose for most Docker usage.
