@@ -27,4 +27,5 @@ For more in-depth information about parameters required for each, or to see comm
 * docker top - Show running processes of a container
 * docker unpause - Resume all processes in a paused container
 * docker version - Show the Docker version
+
 Recently, Docker commands have begun to be isolated into their own docker CLI sections like docker container, to separate them from other cluster management commands. To use this newer syntax, just prepend any command with the container (that is, docker stop turns into docker container stop). You can feel free to use either version, though keep an eye out as you can probably expect the older style to be deprecated at some point even though the new style is overly verbose for most Docker usage.
